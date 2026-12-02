@@ -1,0 +1,4 @@
+.env
+gsd_runs/
+__pycache__/
+gsd_config.json

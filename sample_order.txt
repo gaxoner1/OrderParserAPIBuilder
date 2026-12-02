@@ -1,0 +1,25 @@
+SS00303756
+Order details
+1313451SKO023 - Cary Low Rise Slouchy Wide Leg Jeans
+fromFacilityId	LAX1
+Color SKO
+Size 023
+custom.fromFacilityId	LAX1
+ReturnPeriodInDays	30
+620449	Turkey	0.66 lb	1	€ 149.00	€ 149.00
+1320479ZMM0OS - Mini Shoulder Bag
+Color ZMM
+Size 0OS
+620442 China 0.40 lb 2 € 98.00 € 196.00
+1311111ABC004 - Juliette Linen Dress
+Color ABD
+Size 004
+620444 Viet Nam 0.50 lb 1 € 248.00 € 248.00
+1399999BLK006 - Test Top
+Color BLK
+Size 006
+610910 Atlantis 0.20 lb 1 € 58.00 € 58.00
+1313451SKO023 - Cary Low Rise Slouchy Wide Leg Jeans
+Color SKO
+Size 023
+620449 Turkey 0.66 lb 1 € 149.00 € 149.00
